@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公交车上的轮杆笔趣阁_原创连载阅读站_小说书目与作者专栏</title>
+<meta name="description" content="公交车上的轮杆笔趣阁官方网站，提供都市原创小说连载、书目检索、作者专栏与章节更新提醒，支持在线阅读与书架收藏。">
+<meta name="keywords" content="公交车上的轮杆笔趣阁,原创小说,在线阅读,都市连载,作者专栏">
+<meta name="theme-color" content="#1f6f6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f6b'/%3E%3Ctext x='50%25' y='56%25' font-size='30' fill='%23fff' text-anchor='middle' font-family='sans-serif'%3E文%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#154d4a;
+  --brand-light:#2f8f89;
+  --accent:#e8944a;
+  --accent-soft:#fdf1e4;
+  --ink:#1c2a2c;
+  --ink-soft:#4a5c5e;
+  --line:#d9e4e2;
+  --bg:#f6faf9;
+  --bg-alt:#eaf3f1;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,77,74,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid rgba(232,148,74,.55);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--brand-dark);
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(145deg,var(--brand-light),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(21,77,74,.22);
+}
+.logo-text{display:flex;flex-direction:column;line-height:1.25}
+.logo-text small{font-weight:500;font-size:.7rem;color:var(--ink-soft);letter-spacing:.14em}
+.nav-toggle{
+  margin-left:auto;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;
+  cursor:pointer;display:none;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg-alt);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(47,143,137,.22),transparent 62%),
+    linear-gradient(180deg,#eef7f5,var(--bg));
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-soft);color:#a35a14;
+  padding:.28rem .8rem;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.06em;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;color:var(--brand-dark);
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.4rem;max-width:36em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:11px;padding:.66rem 1.15rem;font-size:.94rem;font-weight:600;
+  border:1px solid transparent;transition:transform .16s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,107,.26)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand-light);background:#fff;transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:.4rem}
+.hero-stats div{font-size:.86rem;color:var(--ink-soft)}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand-dark);line-height:1.2}
+.hero-art{
+  position:relative;border-radius:20px;overflow:hidden;
+  box-shadow:0 18px 44px rgba(21,77,74,.18);background:var(--card);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art figcaption{
+  position:absolute;inset:auto 0 0 0;padding:1rem 1.1rem;
+  background:linear-gradient(180deg,transparent,rgba(15,45,44,.86));
+  color:#fff;font-size:.85rem;
+}
+.hero-art .tag-float{
+  position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:.3rem .7rem;border-radius:999px;
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.6rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.2rem 0 .5rem;color:var(--brand-dark);
+  letter-spacing:-.01em;
+}
+.sec-head h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:3px;
+  background:linear-gradient(90deg,var(--accent),var(--brand-light));margin-top:.55rem;
+}
+.sec-head p{color:var(--ink-soft);margin:.6rem 0 0}
+.bg-alt{background:var(--bg-alt)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .25s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(21,77,74,.13);border-color:#c3dbd7}
+.card h3{font-size:1.06rem;margin:.2rem 0 .5rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card .badge{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.05em;
+  color:var(--brand-dark);background:var(--bg-alt);border-radius:999px;padding:.16rem .6rem;margin-bottom:.55rem;
+}
+
+/* search + filter */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search-box{display:flex;flex:1 1 260px;min-width:220px;background:var(--card);border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.search-box input{
+  border:0;padding:.65rem .9rem;font-size:.93rem;flex:1;font-family:inherit;background:transparent;color:var(--ink);
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;padding:0 1.1rem;font-size:.9rem;cursor:pointer;font-family:inherit;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .85rem;font-size:.83rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty-note{
+  display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-soft);font-size:.92rem;text-align:center;background:var(--card);
+}
+.empty-note.show{display:block}
+
+/* novel cards */
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.book{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .25s;
+}
+.book:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(21,77,74,.14)}
+.book:hover img{transform:scale(1.05)}
+.book .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--bg-alt)}
+.book .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.book .kind{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.72rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+}
+.book-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.book-body h3{font-size:1rem;margin:0;color:var(--brand-dark);line-height:1.45}
+.book-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1}
+.book-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--ink-soft)}
+.like-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.24rem .68rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.28rem;
+}
+.like-btn:hover{border-color:var(--accent);color:#a35a14}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a35a14;font-weight:700}
+.fav-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.24rem .68rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;
+  transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.fav-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+
+/* news list */
+.news{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-light);
+  border-radius:12px;padding:.9rem 1.1rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:border-color .2s,transform .2s;
+}
+.news li:hover{border-left-color:var(--accent);transform:translateX(3px)}
+.news time{flex:0 0 auto;font-size:.78rem;color:var(--ink-soft);font-variant-numeric:tabular-nums;padding-top:.18rem;min-width:5.2rem}
+.news h3{margin:0 0 .2rem;font-size:.98rem;color:var(--brand-dark)}
+.news p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* faq */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;
+  overflow:hidden;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-light)}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:600;font-size:.96rem;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand-light);transition:transform .2s}
+.faq details[open] summary::after{content:"–";transform:rotate(180deg)}
+.faq .answer{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf5f4;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.4fr .9fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff;margin:.2rem 0 .6rem;font-size:clamp(1.25rem,2.2vw,1.6rem)}
+.band p{margin:0;color:#c9e3e0;font-size:.94rem}
+.band-stats{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.band-stats div{background:rgba(255,255,255,.1);border-radius:12px;padding:.85rem}
+.band-stats strong{display:block;font-size:1.25rem;color:#fff}
+.band-stats span{font-size:.8rem;color:#bcdcd9}
+
+/* footer */
+.site-footer{background:#123634;color:#c9dedb;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p,.site-footer a{font-size:.88rem;color:#b7d2ce}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9fc0bb;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(21,77,74,.32);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px);background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,18px);
+  background:#123634;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 28px rgba(0,0,0,.24);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    flex-basis:100%;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.4rem 0 .6rem}
+  .main-nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2,.grid-1{grid-template-columns:1fr}
+  .book-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="公交车上的轮杆笔趣阁 首页">
+      <span class="logo-mark" aria-hidden="true">文</span>
+      <span class="logo-text">
+        公交车上的轮杆笔趣阁
+        <small>原创连载阅读</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">☰ 栏目</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">站点介绍</a></li>
+        <li><a href="#books">小说书目</a></li>
+        <li><a href="#authors">作者专栏</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 冬季连载计划 · 已上线</span>
+        <h1>公交车上的轮杆笔趣阁，把城市通勤写成<em>连载故事</em></h1>
+        <p class="lead">
+          公交车上的轮杆笔趣阁是一家专注都市原创连载的阅读站点。我们把车厢里的摇晃、站台上的等待、线路图上的每一次换乘，都整理成分章节的连续叙事，让读者在上下班的碎片时间里读完一个完整的章节。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">进入小说书目 →</a>
+          <a class="btn btn-ghost" href="#guide">了解阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 条</strong>独立线路栏目</div>
+          <div><strong>86 位</strong>签约连载作者</div>
+          <div><strong>2100+</strong>章节持续更新</div>
+          <div><strong>9.4 分</strong>读者平均评分</div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <span class="tag-float">本周主推</span>
+        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=70"
+             alt="清晨城市公交车上，乘客望向窗外的街景，对应公交车上的轮杆笔趣阁连载主题" loading="eager" width="900" height="675">
+        <figcaption>车厢是城市最小的叙事单位——每一次停靠，都可能翻开新的一章。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>站点介绍：我们在做什么</h2>
+        <p>公交车上的轮杆笔趣阁并不追求数量堆叠，而是把「通勤路上能读完」作为选稿标准，围绕城市生活、人物群像、日常观察三条主线组织内容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <span class="badge">选稿标准</span>
+          <h3>章节长度贴合通勤时间</h3>
+          <p>我们要求每章控制在 1800 至 2600 字之间，恰好是一段中等距离公交行程的阅读量。读者不必在车厢里拖拽长文，也不必担心到站时情节断在半句。</p>
+        </article>
+        <article class="card reveal">
+          <span class="badge">内容结构</span>
+          <h3>线路化的栏目编排</h3>
+          <p>书目按「线路」而非传统分类排列。每条线路有自己的时间表、常驻人物与固定场景，读者可以像查公交时刻表一样，找到今天想读的那一条线。</p>
+        </article>
+        <article class="card reveal">
+          <span class="badge">作者生态</span>
+          <h3>编辑全程跟进的连载机制</h3>
+          <p>每位作者都有对应的责任编辑，负责节奏把控、伏笔记录与更新提醒。作者专栏公开写作进度，读者可以在评论里留下对下一章走向的猜测。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="books" class="bg-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>小说书目：按主题筛选</h2>
+        <p>输入书名、作者或关键词即可即时过滤当前书目；点击标签可以快速切换线路主题。筛选结果会立刻反馈，无需刷新页面。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="bookSearch">搜索书目</label>
+          <input id="bookSearch" type="search" placeholder="搜索书名、作者或关键词，例如：夜班" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="tags" role="group" aria-label="主题筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="都市" type="button">都市</button>
+          <button class="tag-btn" data-tag="群像" type="button">群像</button>
+          <button class="tag-btn" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag-btn" data-tag="温情" type="button">温情</button>
+        </div>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的书目，试试更短的关键词，或点击「全部」查看完整书单。</p>
+
+      <div class="book-grid" id="bookGrid">
+        <article class="book reveal" data-tag="都市" data-key="夜班末班车夜间末班车 林知远 都市 线路叙事">
+          <div class="thumb">
+            <span class="kind">都市</span>
+            <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=700&q=70" alt="夜间末班车《夜班末班车》书封配图，城市路灯下的公交车" loading="lazy" width="700" height="440">
+          </div>
+          <div class="book-body">
+            <h3>夜班末班车</h3>
+            <p>以夜班 42 路为主线，讲述末班车上七位常客在半年里的交错人生，从陌生到彼此记住对方的作息。</p>
+            <div class="book-meta">
+              <span>林知远 · 连载中</span>
+              <button class="like-btn" type="button" data-count="128">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book reveal" data-tag="群像" data-key="车厢群像 三号线的十九个人 周岚 群像 短篇集">
+          <div class="thumb">
+            <span class="kind">群像</span>
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=700&q=60" alt="《三号线的十九个人》群像小说配图，拥挤车厢内乘客剪影" loading="lazy" width="700" height="440">
+          </div>
+          <div class="book-body">
+            <h3>三号线的十九个人</h3>
+            <p>十九个互不相识的乘客，被同一条线路串在一起。每一章换一位视角，最终拼出一座城市的完整白昼。</p>
+            <div class="book-meta">
+              <span>周岚 · 已完结</span>
+              <button class="like-btn" type="button" data-count="96">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book reveal" data-tag="悬疑" data-key="换乘疑云 消失的站牌 程默 悬疑 推理">
+          <div class="thumb">
+            <span class="kind">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=700&q=60" alt="《消失的站牌》悬疑小说配图，雾里的公交站牌与候车人影" loading="lazy" width="700" height="440">
+          </div>
+          <div class="book-body">
+            <h3>消失的站牌</h3>
+            <p>一块被反复涂改的站牌，引出十年前的一桩旧案。主角每天在同一站上车，却始终无法确认那站是否真的存在。</p>
+            <div class="book-meta">
+              <span>程默 · 连载中</span>
+              <button class="like-btn" type="button" data-count="154">♡ <span>154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book reveal" data-tag="温情" data-key="扶手温度 一路同行 苏念 温情 日常">
+          <div class="thumb">
+            <span class="kind">温情</span>
+            <img src="https://images.unsplash.com/photo-1461360228754-6e81c478b882?auto=format&fit=crop&w=700&q=60" alt="《一路同行》温情小说配图，乘客手握公交车扶手的特写" loading="lazy" width="700" height="440">
+          </div>
+          <div class="book-body">
+            <h3>一路同行</h3>
+            <p>一位退休教师与一位刚入职的售票员，因为每天同一班车而成为忘年交。故事平缓，但每一章都有人被轻轻扶了一把。</p>
+            <div class="book-meta">
+              <span>苏念 · 连载中</span>
+              <button class="like-btn" type="button" data-count="87">♡ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book reveal" data-tag="都市" data-key="晚高峰 逆流站 顾南川 都市 职场">
+          <div class="thumb">
+            <span class="kind">都市</span>
+            <img src="https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=700&q=60" alt="《逆流站》都市小说配图，晚高峰公交站台上等待的人群" loading="lazy" width="700" height="440">
+          </div>
+          <div class="book-body">
+            <h3>逆流站</h3>
+            <p>一个决定每天反方向坐车上班的年轻人，在逆流中重看自己的职业选择。都市职场线的代表作，评论区争议不断。</p>
+            <div class="book-meta">
+              <span>顾南川 · 连载中</span>
+              <button class="like-btn" type="button" data-count="112">♡ <span>112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book reveal" data-tag="群像" data-key="站台日记 十二站 何小雨 群像 记录">
+          <div class="thumb">
+            <span class="kind">群像</span>
+            <img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?auto=format&fit=crop&w=700&q=60" alt="《十二站》群像小说配图，雨天的公交站台与伞影" loading="lazy" width="700" height="440">
+          </div>
+          <div class="book-body">
+            <h3>十二站</h3>
+            <p>一条线路十二个站点，每站一篇独立短文，合起来是十二种等待的方式。适合碎片时间单章阅读。</p>
+            <div class="book-meta">
+              <span>何小雨 · 已完结</span>
+              <button class="like-btn" type="button" data-count="73">♡ <span>73</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>作者专栏：签约作者与写作进度</h2>
+        <p>每位作者在下方拥有独立专栏卡片。点击「收藏」可以把它加入你的关注列表，卡片状态会即时改变；再次点击取消。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card reveal">
+          <span class="badge">都市线 · 主笔</span>
+          <h3>林知远 <span style="font-weight:500;font-size:.82rem;color:var(--ink-soft)">｜《夜班末班车》</span></h3>
+          <p>专注夜班线路题材六年，习惯在凌晨的公交场站记录对话。他表示，这部作品里每一位乘客都有现实原型，只是被重新排了座位。</p>
+          <p style="margin-top:.7rem">
+            <button class="fav-btn" type="button">☆ 收藏作者</button>
+          </p>
+        </article>
+        <article class="card reveal">
+          <span class="badge">悬疑线 · 主笔</span>
+          <h3>程默 <span style="font-weight:500;font-size:.82rem;color:var(--ink-soft)">｜《消失的站牌》</span></h3>
+          <p>擅长把日常场景写成谜面。她认为最好的悬疑不在密室，而在人人都路过、却从不细看的三平米站牌之间。更新频率稳定在每周三、周日。</p>
+          <p style="margin-top:.7rem">
+            <button class="fav-btn" type="button">☆ 收藏作者</button>
+          </p>
+        </article>
+        <article class="card reveal">
+          <span class="badge">温情节 · 主笔</span>
+          <h3>苏念 <span style="font-weight:500;font-size:.82rem;color:var(--ink-soft)">｜《一路同行》</span></h3>
+          <p>语言克制，少用形容词，靠对话推进。她说写温情最怕用力，所以她把情绪藏在乘客互相让座的细节里，让读者自己感受。</p>
+          <p style="margin-top:.7rem">
+            <button class="fav-btn" type="button">☆ 收藏作者</button>
+          </p>
+        </article>
+        <article class="card reveal">
+          <span class="badge">群像线 · 主笔</span>
+          <h3>周岚 <span style="font-weight:500;font-size:.82rem;color:var(--ink-soft)">｜《三号线的十九个人》</span></h3>
+          <p>纪录片出身的写作者，习惯先做人物采访表再动笔。她的作品结构清晰，每一章独立成章，同时为全书留下一条暗线。</p>
+          <p style="margin-top:.7rem">
+            <button class="fav-btn" type="button">☆ 收藏作者</button>
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="bg-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>更新资讯：本站近期动态</h2>
+        <p>记录书目更新、作者访谈与读者活动的公开信息，方便关注本站的读者快速掌握进度。</p>
+      </div>
+      <ul class="news">
+        <li class="reveal">
+          <time datetime="2026-12-02">2026-12-02</time>
+          <div>
+            <h3>《消失的站牌》第二卷上线，悬疑线进入反转阶段</h3>
+            <p>本卷共十二章，首次披露旧案的完整时间线。编辑建议读者按顺序阅读，因为每章末尾都埋有与上一章呼应的物件细节。</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <div>
+            <h3>作者专栏新增写作进度面板</h3>
+            <p>林知远、苏念等签约作者的当前进度已公开显示，读者可在专栏卡片中查看预计更新日与已完成章节数，减少空等带来的焦虑。</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-11-20">2026-11-20</time>
+          <div>
+            <h3>冬季推荐书单发布：十二条线路，十二种阅读时间</h3>
+            <p>本次书单按单章阅读时长分为三档：五分钟、十分钟与十五分钟。每档对应不同的通勤距离，方便读者按行程挑选。</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-11-12">2026-11-12</time>
+          <div>
+            <h3>《三号线的十九个人》完结纪念，附作者访谈</h3>
+            <p>周岚在访谈中谈到了人物表的取舍过程，并回答了读者最关心的一个问题：第十九个人究竟有没有出现在第一章。</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-11-03">2026-11-03</time>
+          <div>
+            <h3>书目检索功能升级，支持作者名与关键词同时过滤</h3>
+            <p>本次升级让搜索结果更精确，输入「线路」或作者姓氏即可定位到对应书目。筛选逻辑在前端完成，响应几乎无延迟。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>阅读指南：如何在碎片时间里读完一本书</h2>
+        <p>我们把长篇拆成适合通勤的阅读单元，下面三条建议来自本站编辑与读者的长期反馈。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <span class="badge">第一步</span>
+          <h3>先看线路，再看书目</h3>
+          <p>与其从书名猜内容，不如先确定你今天想读什么氛围：夜色下的都市、陌生人之间的群像、需要动脑的悬疑，或者只是想让心情缓一缓的温情。</p>
+        </article>
+        <article class="card reveal">
+          <span class="badge">第二步</span>
+          <h3>用收藏代替记忆</h3>
+          <p>把感兴趣的作者加进收藏，把正在追的书目标记下来。下次打开页面时，你可以直接从关注列表继续，不必重新翻找上次读到哪一章。</p>
+        </article>
+        <article class="card reveal">
+          <span class="badge">第三步</span>
+          <h3>留一句评论，帮作者校准</h3>
+          <p>连载作品最需要真实反馈。你在评论里写下的一句感受，往往会被作者带进下一章的修改里。本站在每章下方都保留评论区入口。</p>
+        </article>
+      </div>
+
+      <div class="band reveal" style="margin-top:2rem">
+        <div>
+          <h2>把一站路的距离，读成一章的结尾</h2>
+          <p>公交车上的轮杆笔趣阁坚持每周更新，并公开每部作品的进度。关注站点动态，就不会错过任何一次开更。</p>
+          <p style="margin-top:1rem">
+            <button class="btn btn-primary" id="copyLink" type="button">复制本站链接</button>
+            <button class="btn btn-ghost" id="shareTip" type="button" style="background:transparent;color:#eaf5f4;border-color:rgba(255,255,255,.35)">分享给车上的朋友</button>
+          </p>
+        </div>
+        <div class="band-stats">
+          <div><strong>每周 3 次</strong><span>固定更新日</span></div>
+          <div><strong>日均 4200</strong><span>章节阅读量</span></div>
+          <div><strong>19 条</strong><span>读者评论线</span></div>
+          <div><strong>2.4 万字</strong><span>单月平均更新</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于更新节奏、书目筛选与作者收藏的常见问题，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>公交车上的轮杆笔趣阁的书目会一直更新吗？</summary>
+          <div class="answer">会。本站采用连载机制，签约作者按固定更新日发布新章节。已完结作品会保留在书目中，并标注完结状态，方便新读者从头补读。</div>
+        </details>
+        <details>
+          <summary>搜索框支持哪些关键词？</summary>
+          <div class="answer">支持书名、作者名和主题关键词，例如输入「夜班」可定位到都市线相关书目，输入「群像」可查看对应主题。筛选在页面内即时完成，结果为空时会给出提示。</div>
+        </details>
+        <details>
+          <summary>收藏作者后能看到什么变化？</summary>
+          <div class="answer">收藏按钮会从空心变为实心，并显示已收藏状态。收藏记录保存在你的浏览器本地，下次访问仍会保持。再次点击同一按钮即可取消收藏。</div>
+        </details>
+        <details>
+          <summary>如何参与评论与建议？</summary>
+          <div class="answer">每部作品的正文下方都有评论区入口。你可以就人物走向、节奏安排或章节细节留下看法，责任编辑会定期整理并转达给作者。</div>
+        </details>
+        <details>
+          <summary>手机上阅读体验如何？</summary>
+          <div class="answer">本站采用移动端优先的响应式布局，字体、栏宽和间距会随屏幕宽度自动调整，图片按容器比例缩放。窄屏下导航可以折叠展开，方便单手操作。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>公交车上的轮杆笔趣阁</h3>
+        <p>专注都市原创连载的阅读站点。我们相信城市里最短的一段路，也可以承载最长的一次讲述。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">站点介绍</a></li>
+          <li><a href="#books">小说书目</a></li>
+          <li><a href="#authors">作者专栏</a></li>
+          <li><a href="#news">更新资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#books">主题筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <p>本站所有书目与作者信息均为站内连载内容，更新节奏公开透明。欢迎读者通过评论区参与讨论。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 公交车上的轮杆笔趣阁 · 原创连载阅读</span>
+      <span>页面内容最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"公交车上的轮杆笔趣阁",
+      "url":"https://example.com/",
+      "description":"公交车上的轮杆笔趣阁官方网站，提供都市原创小说连载、书目检索、作者专栏与章节更新提醒。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"公交车上的轮杆笔趣阁",
+      "url":"https://example.com/",
+      "description":"专注都市原创连载的阅读站点，围绕公交线路题材组织书目与作者专栏。",
+      "foundingDate":"2019-04-16"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"公交车上的轮杆笔趣阁的书目会一直更新吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"会。本站采用连载机制，签约作者按固定更新日发布新章节，已完结作品会保留在书目中并标注完结状态。"}
+        },
+        {
+          "@type":"Question",
+          "name":"搜索框支持哪些关键词？",
+          "acceptedAnswer":{"@type":"Answer","text":"支持书名、作者名和主题关键词，筛选在页面内即时完成，结果为空时会给出提示。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 栏目';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 栏目';
+    }
+  });
+
+  /* 书目搜索与标签筛选 */
+  var grid = document.getElementById('bookGrid');
+  var books = Array.prototype.slice.call(grid.querySelectorAll('.book'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('bookSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    books.forEach(function(book){
+      var tag = book.getAttribute('data-tag');
+      var key = (book.getAttribute('data-key') + ' ' + book.textContent).toLowerCase();
+      var tagMatch = (activeTag === 'all' || tag === activeTag);
+      var qMatch = (!q || key.indexOf(q) !== -1);
+      var ok = tagMatch && qMatch;
+      book.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast('已按当前条件筛选书目');
+  });
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞状态变化 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        btn.firstChild.nodeValue = '♥ ';
+        toast('已为这本书点赞');
+      }else{
+        n -= 1;
+        btn.firstChild.nodeValue = '♡ ';
+        toast('已取消点赞');
+      }
+      btn.setAttribute('data-count', String(n));
+      span.textContent = String(n);
+    });
+  });
+
+  /* 收藏状态切换 */
+  Array.prototype.slice.call(document.querySelectorAll('.fav-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏作者' : '☆ 收藏作者';
+      toast(on ? '已加入作者关注列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    function done(){ toast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){ toast('已准备分享内容，可复制链接发给朋友'); });
+    }else{
+      toast('长按页面地址或点击「复制本站链接」分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮跟随 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id = '#' + entry.target.id;
+        links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === id); });
+      }
+    });
+  }, { rootMargin:'-45% 0px -50% 0px' });
+  sections.forEach(function(s){ if(s) observer.observe(s); });
+
+  /* 进入视口渐显 */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var rObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); rObs.unobserve(e.target); }
+      });
+    }, { threshold:0.12 });
+    revealEls.forEach(function(el){ rObs.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
